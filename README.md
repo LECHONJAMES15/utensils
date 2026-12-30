@@ -1,6 +1,7 @@
 # utensils
 
-Hi I'm a teen that likes studying programming, this is just for my own stuff. If you see it and want to give tips like handling edge cases and cleaner ways to write code, I'm open :>
+Basically Coreutils—This is just to get better at Unix Programming and understanding the computer better. Very gooderz to learn, I read man pages more than I have the bible unironically.
+
 
 -sheepfucker6000
 (cuz I find it funny)
